@@ -4,28 +4,30 @@ Repository ini berisi kumpulan file JSON yang berisi data soal dan jawaban untuk
 
 ## 📂 Daftar File JSON
 
-| No  | Nama File              | Deskripsi |
-|-----|------------------------|-----------|
-| 1   | **asahotak.json**      | Soal dan jawaban untuk game Asah Otak. |
-| 2   | **caklontong.json**    | Soal dan jawaban dari permainan Cak Lontong. |
-| 3   | **family100.json**     | Data pertanyaan dan jawaban untuk game Family 100. |
-| 4   | **family100_18.json**  | Data pertanyaan dan jawaban Family 100 khusus 18+ / dewasa. |
-| 5   | **lengkapikalimat.json** | Soal untuk melengkapi kalimat yang belum selesai. |
-| 6   | **quiz.json**          | Berbagai macam pertanyaan kuis umum. |
-| 7   | **siapakahaku.json**   | Tebak identitas berdasarkan petunjuk yang diberikan. |
-| 8   | **susunkata.json**     | Game menyusun kata dari huruf yang diacak. |
-| 9   | **tebakbendera.json**  | Kuis menebak bendera negara. |
-| 10  | **tebakbendera2.json** | Versi lain dari kuis tebak bendera. |
-| 11  | **tebakgambar.json**   | Game menebak gambar berdasarkan petunjuk. |
-| 12  | **tebakjiko48.json**   | Kuis terkait grup idola JKT48. |
-| 13  | **tebakkabupaten.json** | Tebak nama kabupaten berdasarkan petunjuk. |
-| 14  | **tebakkalimat.json**  | Game menebak kalimat yang benar. |
-| 15  | **tebakkata.json**     | Permainan menebak kata. |
-| 16  | **tebakkimia.json**    | Soal dan jawaban tentang ilmu kimia. |
-| 17  | **tebaklirik.json**    | Menebak lirik lagu yang hilang. |
-| 18  | **tebakmemberjkt48.json** | Kuis mengenali anggota JKT48. |
-| 19  | **tebaktebakan.json**  | Kumpulan teka-teki dan tebakan umum. |
-| 20  | **tekateki.json**      | Game teka-teki yang mengasah logika. |
+| No  | Nama File                   | Deskripsi |
+|-----|-----------------------------|-----------|
+| 1   | **asahotak.json**           | Soal dan jawaban untuk game Asah Otak. |
+| 2   | **caklontong.json**         | Soal dan jawaban dari permainan Cak Lontong. |
+| 3   | **family100.json**          | Data pertanyaan dan jawaban untuk game Family 100. |
+| 4   | **family100_18.json**       | Data pertanyaan dan jawaban Family 100 khusus 18+ / dewasa. |
+| 5   | **tebakkata_18.json**       | Tebak kata vulgar/dewasa dengan beberapa jawaban yang diterima. |
+| 6   | **quiz_18.json**            | Quiz vulgar/dewasa tentang seks, relasi, dan kesehatan seksual. |
+| 7   | **lengkapikalimat.json**    | Soal untuk melengkapi kalimat yang belum selesai. |
+| 8   | **quiz.json**               | Berbagai macam pertanyaan kuis umum. |
+| 9   | **siapakahaku.json**        | Tebak identitas berdasarkan petunjuk yang diberikan. |
+| 10  | **susunkata.json**          | Game menyusun kata dari huruf yang diacak. |
+| 11  | **tebakbendera.json**       | Kuis menebak bendera negara. |
+| 12  | **tebakbendera2.json**      | Versi lain dari kuis tebak bendera. |
+| 13  | **tebakgambar.json**        | Game menebak gambar berdasarkan petunjuk. |
+| 14  | **tebakjiko48.json**        | Kuis terkait grup idola JKT48. |
+| 15  | **tebakkabupaten.json**     | Tebak nama kabupaten berdasarkan petunjuk. |
+| 16  | **tebakkalimat.json**       | Game menebak kalimat yang benar. |
+| 17  | **tebakkata.json**          | Permainan menebak kata. |
+| 18  | **tebakkimia.json**         | Soal dan jawaban tentang ilmu kimia. |
+| 19  | **tebaklirik.json**         | Menebak lirik lagu yang hilang. |
+| 20  | **tebakmemberjkt48.json**   | Kuis mengenali anggota JKT48. |
+| 21  | **tebaktebakan.json**       | Kumpulan teka-teki dan tebakan umum. |
+| 22  | **tekateki.json**           | Game teka-teki yang mengasah logika. |
 
 ## 📥 Cara Penggunaan
 
