@@ -1,52 +1,362 @@
 [
-  { "question": "Ibukota Indonesia?", "answer": "jakarta" },
-  { "question": "Planet terdekat dengan matahari?", "answer": "merkurius" },
-  { "question": "Hasil dari 3 + 4?", "answer": "7" },
-  { "question": "Nama samudra terbesar di dunia?", "answer": "pasifik" },
-  { "question": "Siapa penemu lampu pijar?", "answer": "edison" },
-  { "question": "Hewan darat tercepat?", "answer": "cheetah" },
-  { "question": "Nama benua terkecil?", "answer": "australia" },
-  { "question": "Logam terkuat di dunia?", "answer": "tungsten" },
-  { "question": "Penemu telepon?", "answer": "bell" },
-  { "question": "Bahasa yang paling banyak digunakan di dunia?", "answer": "mandarin" },
-  { "question": "Presiden pertama Indonesia?", "answer": "soekarno" },
-  { "question": "Jumlah warna pada pelangi?", "answer": "7" },
-  { "question": "Hewan terbesar di dunia?", "answer": "paus" },
-  { "question": "Negara terluas di dunia?", "answer": "rusia" },
-  { "question": "Unsur kimia dengan simbol 'O'?", "answer": "oksigen" },
-  { "question": "Planet terbesar di tata surya?", "answer": "jupiter" },
-  { "question": "Tahun Proklamasi Kemerdekaan Indonesia?", "answer": "1945" },
-  { "question": "Nama satelit alami Bumi?", "answer": "bulan" },
-  { "question": "Ibu kota Jepang?", "answer": "tokyo" },
-  { "question": "Alat musik tradisional dari Sunda?", "answer": "angklung" },
-  { "question": "Benua yang memiliki gurun Sahara?", "answer": "afrika" },
-  { "question": "Siapa penulis novel 'Harry Potter'?", "answer": "rowling" },
-  { "question": "Laut terbesar di dunia?", "answer": "karang" },
-  { "question": "Ibukota Prancis?", "answer": "paris" },
-  { "question": "Gunung tertinggi di dunia?", "answer": "everest" },
-  { "question": "Nama sungai terpanjang di dunia?", "answer": "nil" },
-  { "question": "Tahun berapa Perang Dunia II dimulai?", "answer": "1939" },
-  { "question": "Penyakit yang disebabkan oleh virus HIV?", "answer": "aids" },
-  { "question": "Nama kota terpadat di dunia?", "answer": "tokyo" },
-  { "question": "Siapa yang dianggap sebagai 'Bapak Mikrokomputer'?", "answer": "gates" },
-  { "question": "Simbol kimia untuk emas?", "answer": "au" },
-  { "question": "Negara dengan populasi terbanyak di dunia?", "answer": "cina" },
-  { "question": "Penyakit yang disebabkan oleh kekurangan vitamin C?", "answer": "skorbut" },
-  { "question": "Penemu mesin cetak?", "answer": "gutenberg" },
-  { "question": "Nama kucing peliharaan dalam film 'Garfield'?", "answer": "garfield" },
-  { "question": "Bahan bakar fosil yang sering digunakan untuk menjalankan kendaraan?", "answer": "bensin" },
-  { "question": "Negara yang berbatasan langsung dengan Indonesia di utara?", "answer": "malaysia" },
-  { "question": "Pulau terbesar di Indonesia?", "answer": "kalimantan" },
-  { "question": "Hewan nasional Australia?", "answer": "kanguru" },
-  { "question": "Planet yang dikenal sebagai 'Planet Merah'?", "answer": "mars" },
-  { "question": "Ibukota Australia?", "answer": "canberra" },
-  { "question": "Alat pengukur kekuatan gempa?", "answer": "seismograf" },
-  { "question": "Film terlaris sepanjang masa?", "answer": "avatar" },
-  { "question": "Penemu teori relativitas?", "answer": "einstein" },
-  { "question": "Negara dengan jumlah pulau terbanyak?", "answer": "indonesia" },
-  { "question": "Bahasa yang digunakan di Brasil?", "answer": "portugis" },
-  { "question": "Mata uang yang digunakan di Jepang?", "answer": "yen" },
-  { "question": "Ibukota Amerika Serikat?", "answer": "washington" },
-  { "question": "Nama bandara internasional di Jakarta?", "answer": "soekarnohatta" },
-  { "question": "Penulis dari buku 'The Lord of the Rings'?", "answer": "tolkien" }
+ {
+  "question": "Ibukota Indonesia?",
+  "answer": "jakarta"
+ },
+ {
+  "question": "Planet terdekat dengan matahari?",
+  "answer": "merkurius"
+ },
+ {
+  "question": "Hasil dari 3 + 4?",
+  "answer": "7"
+ },
+ {
+  "question": "Nama samudra terbesar di dunia?",
+  "answer": "pasifik"
+ },
+ {
+  "question": "Siapa penemu lampu pijar?",
+  "answer": "edison"
+ },
+ {
+  "question": "Hewan darat tercepat?",
+  "answer": "cheetah"
+ },
+ {
+  "question": "Nama benua terkecil?",
+  "answer": "australia"
+ },
+ {
+  "question": "Logam terkuat di dunia?",
+  "answer": "tungsten"
+ },
+ {
+  "question": "Penemu telepon?",
+  "answer": "bell"
+ },
+ {
+  "question": "Bahasa yang paling banyak digunakan di dunia?",
+  "answer": "mandarin"
+ },
+ {
+  "question": "Presiden pertama Indonesia?",
+  "answer": "soekarno"
+ },
+ {
+  "question": "Jumlah warna pada pelangi?",
+  "answer": "7"
+ },
+ {
+  "question": "Hewan terbesar di dunia?",
+  "answer": "paus"
+ },
+ {
+  "question": "Negara terluas di dunia?",
+  "answer": "rusia"
+ },
+ {
+  "question": "Unsur kimia dengan simbol 'O'?",
+  "answer": "oksigen"
+ },
+ {
+  "question": "Planet terbesar di tata surya?",
+  "answer": "jupiter"
+ },
+ {
+  "question": "Tahun Proklamasi Kemerdekaan Indonesia?",
+  "answer": "1945"
+ },
+ {
+  "question": "Nama satelit alami Bumi?",
+  "answer": "bulan"
+ },
+ {
+  "question": "Ibu kota Jepang?",
+  "answer": "tokyo"
+ },
+ {
+  "question": "Alat musik tradisional dari Sunda?",
+  "answer": "angklung"
+ },
+ {
+  "question": "Benua yang memiliki gurun Sahara?",
+  "answer": "afrika"
+ },
+ {
+  "question": "Siapa penulis novel 'Harry Potter'?",
+  "answer": "rowling"
+ },
+ {
+  "question": "Laut terbesar di dunia?",
+  "answer": "samudra pasifik"
+ },
+ {
+  "question": "Ibukota Prancis?",
+  "answer": "paris"
+ },
+ {
+  "question": "Gunung tertinggi di dunia?",
+  "answer": "everest"
+ },
+ {
+  "question": "Nama sungai terpanjang di dunia?",
+  "answer": "nil"
+ },
+ {
+  "question": "Tahun berapa Perang Dunia II dimulai?",
+  "answer": "1939"
+ },
+ {
+  "question": "Penyakit yang disebabkan oleh virus HIV?",
+  "answer": "aids"
+ },
+ {
+  "question": "Nama kota terpadat di dunia?",
+  "answer": "tokyo"
+ },
+ {
+  "question": "Siapa yang dianggap sebagai 'Bapak Mikrokomputer'?",
+  "answer": "bill gates"
+ },
+ {
+  "question": "Simbol kimia untuk emas?",
+  "answer": "au"
+ },
+ {
+  "question": "Negara dengan populasi terbanyak di dunia?",
+  "answer": "india"
+ },
+ {
+  "question": "Penyakit yang disebabkan oleh kekurangan vitamin C?",
+  "answer": "skorbut"
+ },
+ {
+  "question": "Penemu mesin cetak?",
+  "answer": "gutenberg"
+ },
+ {
+  "question": "Nama kucing peliharaan dalam film 'Garfield'?",
+  "answer": "garfield"
+ },
+ {
+  "question": "Bahan bakar fosil yang sering digunakan untuk menjalankan kendaraan?",
+  "answer": "bensin"
+ },
+ {
+  "question": "Negara yang berbatasan langsung dengan Indonesia di utara?",
+  "answer": "malaysia"
+ },
+ {
+  "question": "Pulau terbesar di Indonesia?",
+  "answer": "kalimantan"
+ },
+ {
+  "question": "Hewan nasional Australia?",
+  "answer": "kanguru"
+ },
+ {
+  "question": "Planet yang dikenal sebagai 'Planet Merah'?",
+  "answer": "mars"
+ },
+ {
+  "question": "Ibukota Australia?",
+  "answer": "canberra"
+ },
+ {
+  "question": "Alat pengukur kekuatan gempa?",
+  "answer": "seismograf"
+ },
+ {
+  "question": "Film terlaris sepanjang masa?",
+  "answer": "avatar"
+ },
+ {
+  "question": "Penemu teori relativitas?",
+  "answer": "einstein"
+ },
+ {
+  "question": "Negara dengan jumlah pulau terbanyak?",
+  "answer": "indonesia"
+ },
+ {
+  "question": "Bahasa yang digunakan di Brasil?",
+  "answer": "portugis"
+ },
+ {
+  "question": "Mata uang yang digunakan di Jepang?",
+  "answer": "yen"
+ },
+ {
+  "question": "Ibukota Amerika Serikat?",
+  "answer": "washington"
+ },
+ {
+  "question": "Nama bandara internasional di Jakarta?",
+  "answer": "soekarno hatta"
+ },
+ {
+  "question": "Penulis dari buku 'The Lord of the Rings'?",
+  "answer": "tolkien"
+ },
+ {
+  "question": "Presiden Indonesia yang menjabat 2024-2029?",
+  "answer": "prabowo"
+ },
+ {
+  "question": "Ibu kota baru Indonesia yang sedang dibangun di Kalimantan Timur?",
+  "answer": "ikn"
+ },
+ {
+  "question": "Nama pasangan Prabowo Subianto sebagai Wakil Presiden 2024?",
+  "answer": "gibran"
+ },
+ {
+  "question": "Vokalis band Coldplay?",
+  "answer": "chris martin"
+ },
+ {
+  "question": "Film animasi Disney 2024 tentang emosi bernama Anxiety?",
+  "answer": "inside out 2"
+ },
+ {
+  "question": "Penyanyi pop yang merilis album 'Midnights'?",
+  "answer": "taylor swift"
+ },
+ {
+  "question": "Grup K-pop yang personelnya BTS?",
+  "answer": "bangtan"
+ },
+ {
+  "question": "Aplikasi video pendek milik ByteDance?",
+  "answer": "tiktok"
+ },
+ {
+  "question": "Mata uang digital terbesar berdasarkan kapitalisasi pasar?",
+  "answer": "bitcoin"
+ },
+ {
+  "question": "Chatbot AI dari OpenAI yang dirilis 2022?",
+  "answer": "chatgpt"
+ },
+ {
+  "question": "Nama model bahasa besar buatan Anthropic?",
+  "answer": "claude"
+ },
+ {
+  "question": "Nama AI buatan Google yang bisa menulis dan membuat gambar?",
+  "answer": "gemini"
+ },
+ {
+  "question": "Perusahaan pembuat chip desain AI asal Amerika?",
+  "answer": "nvidia"
+ },
+ {
+  "question": "Nama stadion megah baru di Jakarta yang dipakai konser Coldplay 2023?",
+  "answer": "gelora bung karno"
+ },
+ {
+  "question": "Tim nasional yang juara Piala Dunia 2022 di Qatar?",
+  "answer": "argentina"
+ },
+ {
+  "question": "Pemain yang memenangi Ballon d'Or 2024?",
+  "answer": "rodri"
+ },
+ {
+  "question": "Klub sepak bola yang menjuarai Liga Champions 2024-2025?",
+  "answer": "psg"
+ },
+ {
+  "question": "Pemain bola Portugal yang berjuluk CR7?",
+  "answer": "ronaldo"
+ },
+ {
+  "question": "Nama aplikasi ojek online terbesar di Indonesia?",
+  "answer": "gojek"
+ },
+ {
+  "question": "Aplikasi belanja online asal Singapura berlogo Shopee?",
+  "answer": "shopee"
+ },
+ {
+  "question": "Virus yang menyebabkan pandemi dunia sejak 2019?",
+  "answer": "corona"
+ },
+ {
+  "question": "Nama wabah virus corona yang menyerang pernapasan 2020?",
+  "answer": "covid 19"
+ },
+ {
+  "question": "Menteri Keuangan Indonesia periode 2024 adalah Sri?",
+  "answer": "mulyani"
+ },
+ {
+  "question": "Gubernur Jakarta yang dilantik pada 2025?",
+  "answer": "pramono anung"
+ },
+ {
+  "question": "Nama aplikasi AI pembuat gambar dari OpenAI?",
+  "answer": "dall e"
+ },
+ {
+  "question": "Platform media sosial milik Mark Zuckerberg selain Facebook?",
+  "answer": "instagram"
+ },
+ {
+  "question": "Negara yang menjadi tuan rumah Olimpiade 2024?",
+  "answer": "prancis"
+ },
+ {
+  "question": "Kota tuan rumah Olimpiade 2024?",
+  "answer": "paris"
+ },
+ {
+  "question": "Kendaraan listrik merek Indonesia yang dipopulerkan Menteri ESDM?",
+  "answer": "wuling"
+ },
+ {
+  "question": "Nama pencarian internet paling populer di dunia?",
+  "answer": "google"
+ },
+ {
+  "question": "Aplikasi streaming video berlogo N merah?",
+  "answer": "netflix"
+ },
+ {
+  "question": "Situs web yang bebas disunting dan kini miliki lebih dari 60 juta artikel?",
+  "answer": "wikipedia"
+ },
+ {
+  "question": "Nama penyakit yang disebabkan virus corona baru pada 2019?",
+  "answer": "covid"
+ },
+ {
+  "question": "Bahan bakar ramah lingkungan yang berasal dari minyak sawit?",
+  "answer": "biodiesel"
+ },
+ {
+  "question": "Nama program makan bergizi gratis pemerintahan Prabowo?",
+  "answer": "makan bergizi gratis"
+ },
+ {
+  "question": "Mantan pembalap F1 yang pindah ke Ferrari pada 2025?",
+  "answer": "hamilton"
+ },
+ {
+  "question": "Pemain bulu tangkis tunggal putra Indonesia yang juara All England 2024?",
+  "answer": "jonatan"
+ },
+ {
+  "question": "Animasi Jepang yang populer dengan tokoh Tanjiro?",
+  "answer": "demon slayer"
+ },
+ {
+  "question": "Platform live streaming game milik Amazon?",
+  "answer": "twitch"
+ },
+ {
+  "question": "Nama program kecerdasan buatan OpenRouter yang dipakai banyak chatbot?",
+  "answer": "openrouter"
+ }
 ]

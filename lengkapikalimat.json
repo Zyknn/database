@@ -1,382 +1,414 @@
 [
-    {
-        "pertanyaan": "Bagai anak ____ kehilangan induknya",
-        "jawaban": "Ayam"
-    },
-    {
-        "pertanyaan": "Bagai air di ____ talas",
-        "jawaban": "Daun"
-    },
-    {
-        "pertanyaan": "Hidup dikandung _______ mati dikandung tanah",
-        "jawaban": "Adat"
-    },
-    {
-        "pertanyaan": "Jauh di _______ , dekat di hati",
-        "jawaban": "Mata"
-    },
-    {
-        "pertanyaan": "Tak ada rotan _______ pun jadi",
-        "jawaban": "Akar"
-    },
-    {
-        "pertanyaan": "Utang emas boleh dibayar, Utang _______ dibawa mati",
-        "jawaban": "Budi"
-    },
-    {
-        "pertanyaan": "Ada udang dibalik _______",
-        "jawaban": "Batu"
-    },
-    {
-        "pertanyaan": "Ada _______ ada semut",
-        "jawaban": "Gula"
-    },
-    {
-        "pertanyaan": "Kura _______ dalam Perahu",
-        "jawaban": "Kura"
-    },
-    {
-        "pertanyaan": "Ada _______ ada api",
-        "jawaban": "Asap"
-    },
-    {
-        "pertanyaan": "Bagai _______ dan langit",
-        "jawaban": "Bumi"
-    },
-    {
-        "pertanyaan": "Daripada hujan _______ di negeri orang, lebih baik hujan batu di negeri sendiri",
-        "jawaban": "Emas"
-    },
-    {
-        "pertanyaan": "Dikasih _______ minta jantung",
-        "jawaban": "Hati"
-    },
-    {
-        "pertanyaan": "_______ lubang tutup lubang",
-        "jawaban": "Gali"
-    },
-    {
-        "pertanyaan": "Hangat hangat _______ ayam",
-        "jawaban": "Tahi"
-    },
-    {
-        "pertanyaan": "Hemat pangkal _______ , rajin pangkal pandai",
-        "jawaban": "Kaya"
-    },
-    {
-        "pertanyaan": "_______ bertanya sesat dijalan",
-        "jawaban": "Malu"
-    },
-    {
-        "pertanyaan": "_______ sudah menjadi bubur",
-        "jawaban": "Nasi"
-    },
-    {
-        "pertanyaan": "Pucuk dicinta _______ pun tiba",
-        "jawaban": "Ulam"
-    },
-    {
-        "pertanyaan": "Seperti ilmu _______ makin berisi makin merunduk",
-        "jawaban": "Padi"
-    },
-    {
-        "pertanyaan": "Tong ___________ nyaring bunyinya",
-        "jawaban": "kosong"
-    },
-    {
-        "pertanyaan": "Senjata _________ tuan",
-        "jawaban": "Makan"
-    },
-    {
-        "pertanyaan": "Tak ada ___________ yang tak retak",
-        "jawaban": "Gading"
-    },
-    {
-        "pertanyaan": "Tuntutlah _______ hingga ke negeri Cina",
-        "jawaban": "Ilmu"
-    },
-    {
-        "pertanyaan": "Besar _________ dari pada tiang",
-        "jawaban": "Pasak"
-    },
-    {
-        "pertanyaan": "Sepandai-pandainya _________ melompat, sekali waktu jatuh juga",
-        "jawaban": "Tupai"
-    },
-    {
-        "pertanyaan": "Hancur _________ dikandung tanah, budi baik dikenang juga",
-        "jawaban": "Badan"
-    },
-    {
-        "pertanyaan": "Bersatu kita teguh, _______________ kita runtuh",
-        "jawaban": "Bercerai"
-    },
-    {
-        "pertanyaan": "Habis manis _________ dibuang",
-        "jawaban": "Sepah"
-    },
-    {
-        "pertanyaan": "Hidup _________ mati tak hendak/mau",
-        "jawaban": "Segan"
-    },
-    {
-        "pertanyaan": "Lain ladang lain belalang, lain _________ lain ikannya",
-        "jawaban": "Lubuk"
-    },
-    {
-        "pertanyaan": "Menjilat _________ sendiri",
-        "jawaban": "Ludah"
-    },
-    {
-        "pertanyaan": "Memancing di air _________",
-        "jawaban": "Ludah"
-    },
-    {
-        "pertanyaan": "_________ makan tanaman",
-        "jawaban": "Pagar"
-    },
-    {
-        "pertanyaan": "Seperti kuda _________ dari pinggitan",
-        "jawaban": "Lepas"
-    },
-    {
-        "pertanyaan": "Air ___________ tanda tak dalam",
-        "jawaban": "Beriak"
-    },
-    {
-        "pertanyaan": "Ayam berkokok hari _________",
-        "jawaban": "Siang"
-    },
-    {
-        "pertanyaan": "Bagai air di daun _________",
-        "jawaban": "Talas"
-    },
-    {
-        "pertanyaan": "Bagai _________ dalam tempurung",
-        "jawaban": "Katak"
-    },
-    {
-        "pertanyaan": "Di mana bumi di _________ disitu langit dijunjung",
-        "jawaban": "Pijak"
-    },
-    {
-        "pertanyaan": "Guru kencing berdiri, _________ kencing berlari",
-        "jawaban": "Murid"
-    },
-    {
-        "pertanyaan": "Kecil-kecil cabai _________",
-        "jawaban": "Rawit"
-    },
-    {
-        "pertanyaan": "Sudah _________ tertimpa tangga",
-        "jawaban": "Jatuh"
-    },
-    {
-        "pertanyaan": "Sambil menyelam _________ air",
-        "jawaban": "Minum"
-    },
-    {
-        "pertanyaan": "Seperti ayam kehilangan _________",
-        "jawaban": "Induk"
-    },
-    {
-        "pertanyaan": "Sedia payung sebelum _________",
-        "jawaban": "Hujan"
-    },
-    {
-        "pertanyaan": "Sedikit demi sedikit lama-lama menjadi _________",
-        "jawaban": "Bukit"
-    },
-    {
-        "pertanyaan": "_________ mati dilumbung padi",
-        "jawaban": "Tikus"
-    },
-    {
-        "pertanyaan": "_________ ke bawah tumpul ke atas",
-        "jawaban": "Tajam"
-    },
-    {
-        "pertanyaan": "_________ adalah uang",
-        "jawaban": "Waktu"
-    },
-    {
-        "pertanyaan": "Badai _________ berlalu",
-        "jawaban": "Pasti"
-    },
-    {
-        "pertanyaan": "_________ dalam selimut",
-        "jawaban": "Musuh"
-    },
-    {
-        "pertanyaan": "Umur setahun ___________ , darah setapuk pinang",
-        "jawaban": "Jagung"
-    },
-    {
-        "pertanyaan": "Bagaikan ___________ dalam sangkar",
-        "jawaban": "Burung"
-    },
-    {
-        "pertanyaan": "Ada uang ada ___________",
-        "jawaban": "Barang"
-    },
-    {
-        "pertanyaan": "Tak kenal maka tak _______",
-        "jawaban": "sayang"
-    },
-    {
-        "pertanyaan": "Bagai ___________ dibelah dua",
-        "jawaban": "Pinang"
-    },
-    {
-        "pertanyaan": "Diam ___________ bahasa",
-        "jawaban": "Seribu"
-    },
-    {
-        "pertanyaan": "Harimau mati meninggalkan ___________ , gajah mati meninggalkan gading",
-        "jawaban": "Belang"
-    },
-    {
-        "pertanyaan": "___________ lupa akan kulitnya",
-        "jawaban": "Kacang"
-    },
-    {
-        "pertanyaan": "___________ batu sembunyi tangan",
-        "jawaban": "Lempar"
-    },
-    {
-        "pertanyaan": "Air ___________ menghanyutkan",
-        "jawaban": "Tenang"
-    },
-    {
-        "pertanyaan": "Datang tak dijemput ___________ tidak diantar",
-        "jawaban": "Pulang"
-    },
-    {
-        "pertanyaan": "Dari ___________ yang jernih tak akan mengalir air yang keruh",
-        "jawaban": "Telaga"
-    },
-    {
-        "pertanyaan": "___________ badan dikandung tanah budi baik terkenang juga",
-        "jawaban": "Hancur"
-    },
-    {
-        "pertanyaan": "___________ berbulu ayam",
-        "jawaban": "Musang"
-    },
-    {
-        "pertanyaan": "Berakit-rakit ke _______",
-        "jawaban": "hulu"
-    },
-    {
-        "pertanyaan": "Tua-tua ___________ makin tua makin menjadi",
-        "jawaban": "Keladi"
-    },
-    {
-        "pertanyaan": "Berat sama ___________ , ringan sama dijinjing",
-        "jawaban": "Dipikul"
-    },
-    {
-        "pertanyaan": "Bagai ___________ merindukan bulan",
-        "jawaban": "Pungguk"
-    },
-    {
-        "pertanyaan": "Air susu ___________ dengan air tuba",
-        "jawaban": "Dibalas"
-    },
-    {
-        "pertanyaan": "Bagai burung dalam ___________",
-        "jawaban": "Sangkar"
-    },
-    {
-        "pertanyaan": "Berguru kepalang ajar seperti bunga ___________ tak jadi",
-        "jawaban": "Kembang"
-    },
-    {
-        "pertanyaan": "Anjing menggonggong kafilah ___________",
-        "jawaban": "Berlalu"
-    },
-    {
-        "pertanyaan": "Dunia tak ___________ daun kelor",
-        "jawaban": "Selebar"
-    },
-    {
-        "pertanyaan": "Gajah di ___________ mata tak tampat, semut diseberang lautan tampak",
-        "jawaban": "Pelupuk"
-    },
-    {
-        "pertanyaan": "Gajah mati meninggalkan gading, ___________ mati meninggalkan belang",
-        "jawaban": "Harimau"
-    },
-    {
-        "pertanyaan": "Menepuk air di dulang, terpercik muka ___________",
-        "jawaban": "Sendiri"
-    },
-    {
-        "pertanyaan": "Seperti pinang ___________ dua",
-        "jawaban": "Dibelah"
-    },
-    {
-        "pertanyaan": "Nasi sudah menjadi _______",
-        "jawaban": "bubur"
-    },
-    {
-        "pertanyaan": "Dari semak ke ___________",
-        "jawaban": "Belukar"
-    },
-    {
-        "pertanyaan": "Daripada hidup bercermin ___________ , lebih baik mati berkalang tanah",
-        "jawaban": "Bangkai"
-    },
-    {
-        "pertanyaan": "Habis _________ sepah dibuang",
-        "jawaban": "Manis"
-    },
-    {
-        "pertanyaan": "Laksana _______ beriring",
-        "jawaban": "semut"
-    },
-    {
-        "pertanyaan": "Maksud hati memeluk ___________ , apa daya tangan tak sampai",
-        "jawaban": "Gunung"
-    },
-    {
-        "pertanyaan": "Malu _______________ sesat di jalan",
-        "jawaban": "Bertanya"
-    },
-    {
-        "pertanyaan": "Sambil _______________ minum air",
-        "jawaban": "Menyelam"
-    },
-    {
-        "pertanyaan": "Ada uang abang di ___________ , tak ada uang abang melayang",
-        "jawaban": "Sayang"
-    },
-    {
-        "pertanyaan": "Air susu dibalas dengan air _______",
-        "jawaban": "Tuba"
-    },
-    {
-        "pertanyaan": "Kacang lupa akan _______________",
-        "jawaban": "Kulitnya"
-    },
-    {
-        "pertanyaan": "_______________ air ludah",
-        "jawaban": "Menjilat"
-    },
-    {
-        "pertanyaan": "_______________ berburu/berbulu domba",
-        "jawaban": "Serigala"
-    },
-    {
-        "pertanyaan": "Lidah tak _______________",
-        "jawaban": "Bertulang"
-    },
-    {
-        "pertanyaan": "Selama hayat masih di _____________ badan",
-        "jawaban": "Kandung"
-    },
-    {
-        "pertanyaan": "Jangan _________________ di air keruh",
-        "jawaban": "Bercermin"
-    }
+ {
+  "pertanyaan": "Bagai anak ____ kehilangan induknya",
+  "jawaban": "Ayam"
+ },
+ {
+  "pertanyaan": "Bagai air di ____ talas",
+  "jawaban": "Daun"
+ },
+ {
+  "pertanyaan": "Hidup dikandung ____ mati dikandung tanah",
+  "jawaban": "Adat"
+ },
+ {
+  "pertanyaan": "Jauh di ____ , dekat di hati",
+  "jawaban": "Mata"
+ },
+ {
+  "pertanyaan": "Tak ada rotan ____ pun jadi",
+  "jawaban": "Akar"
+ },
+ {
+  "pertanyaan": "Utang emas boleh dibayar, Utang ____ dibawa mati",
+  "jawaban": "Budi"
+ },
+ {
+  "pertanyaan": "Ada udang dibalik ____",
+  "jawaban": "Batu"
+ },
+ {
+  "pertanyaan": "Ada ____ ada semut",
+  "jawaban": "Gula"
+ },
+ {
+  "pertanyaan": "Kura ____ dalam Perahu",
+  "jawaban": "Kura"
+ },
+ {
+  "pertanyaan": "Ada ____ ada api",
+  "jawaban": "Asap"
+ },
+ {
+  "pertanyaan": "Bagai ____ dan langit",
+  "jawaban": "Bumi"
+ },
+ {
+  "pertanyaan": "Daripada hujan ____ di negeri orang, lebih baik hujan batu di negeri sendiri",
+  "jawaban": "Emas"
+ },
+ {
+  "pertanyaan": "Dikasih ____ minta jantung",
+  "jawaban": "Hati"
+ },
+ {
+  "pertanyaan": "____ lubang tutup lubang",
+  "jawaban": "Gali"
+ },
+ {
+  "pertanyaan": "Hangat hangat ____ ayam",
+  "jawaban": "Tahi"
+ },
+ {
+  "pertanyaan": "Hemat pangkal ____ , rajin pangkal pandai",
+  "jawaban": "Kaya"
+ },
+ {
+  "pertanyaan": "____ bertanya sesat dijalan",
+  "jawaban": "Malu"
+ },
+ {
+  "pertanyaan": "____ sudah menjadi bubur",
+  "jawaban": "Nasi"
+ },
+ {
+  "pertanyaan": "Pucuk dicinta ____ pun tiba",
+  "jawaban": "Ulam"
+ },
+ {
+  "pertanyaan": "Seperti ilmu ____ makin berisi makin merunduk",
+  "jawaban": "Padi"
+ },
+ {
+  "pertanyaan": "Tong ____ nyaring bunyinya",
+  "jawaban": "kosong"
+ },
+ {
+  "pertanyaan": "Senjata ______ tuan",
+  "jawaban": "Makan"
+ },
+ {
+  "pertanyaan": "Tak ada ____ yang tak retak",
+  "jawaban": "Gading"
+ },
+ {
+  "pertanyaan": "Tuntutlah ____ hingga ke negeri Cina",
+  "jawaban": "Ilmu"
+ },
+ {
+  "pertanyaan": "Besar ______ dari pada tiang",
+  "jawaban": "Pasak"
+ },
+ {
+  "pertanyaan": "Sepandai-pandainya ______ melompat, sekali waktu jatuh juga",
+  "jawaban": "Tupai"
+ },
+ {
+  "pertanyaan": "Hancur ______ dikandung tanah, budi baik dikenang juga",
+  "jawaban": "Badan"
+ },
+ {
+  "pertanyaan": "Bersatu kita teguh, _____ kita runtuh",
+  "jawaban": "Bercerai"
+ },
+ {
+  "pertanyaan": "Habis manis ______ dibuang",
+  "jawaban": "Sepah"
+ },
+ {
+  "pertanyaan": "Hidup ______ mati tak hendak/mau",
+  "jawaban": "Segan"
+ },
+ {
+  "pertanyaan": "Lain ladang lain belalang, lain ______ lain ikannya",
+  "jawaban": "Lubuk"
+ },
+ {
+  "pertanyaan": "Menjilat ______ sendiri",
+  "jawaban": "Ludah"
+ },
+ {
+  "pertanyaan": "Memancing di air ______",
+  "jawaban": "Ludah"
+ },
+ {
+  "pertanyaan": "______ makan tanaman",
+  "jawaban": "Pagar"
+ },
+ {
+  "pertanyaan": "Seperti kuda ______ dari pinggitan",
+  "jawaban": "Lepas"
+ },
+ {
+  "pertanyaan": "Air ____ tanda tak dalam",
+  "jawaban": "Beriak"
+ },
+ {
+  "pertanyaan": "Ayam berkokok hari ______",
+  "jawaban": "Siang"
+ },
+ {
+  "pertanyaan": "Bagai air di daun ______",
+  "jawaban": "Talas"
+ },
+ {
+  "pertanyaan": "Bagai ______ dalam tempurung",
+  "jawaban": "Katak"
+ },
+ {
+  "pertanyaan": "Di mana bumi di ______ disitu langit dijunjung",
+  "jawaban": "Pijak"
+ },
+ {
+  "pertanyaan": "Guru kencing berdiri, ______ kencing berlari",
+  "jawaban": "Murid"
+ },
+ {
+  "pertanyaan": "Kecil-kecil cabai ______",
+  "jawaban": "Rawit"
+ },
+ {
+  "pertanyaan": "Sudah ______ tertimpa tangga",
+  "jawaban": "Jatuh"
+ },
+ {
+  "pertanyaan": "Sambil menyelam ______ air",
+  "jawaban": "Minum"
+ },
+ {
+  "pertanyaan": "Seperti ayam kehilangan ______",
+  "jawaban": "Induk"
+ },
+ {
+  "pertanyaan": "Sedia payung sebelum ______",
+  "jawaban": "Hujan"
+ },
+ {
+  "pertanyaan": "Sedikit demi sedikit lama-lama menjadi ______",
+  "jawaban": "Bukit"
+ },
+ {
+  "pertanyaan": "______ mati dilumbung padi",
+  "jawaban": "Tikus"
+ },
+ {
+  "pertanyaan": "______ ke bawah tumpul ke atas",
+  "jawaban": "Tajam"
+ },
+ {
+  "pertanyaan": "______ adalah uang",
+  "jawaban": "Waktu"
+ },
+ {
+  "pertanyaan": "Badai ______ berlalu",
+  "jawaban": "Pasti"
+ },
+ {
+  "pertanyaan": "______ dalam selimut",
+  "jawaban": "Musuh"
+ },
+ {
+  "pertanyaan": "Umur setahun ____ , darah setapuk pinang",
+  "jawaban": "Jagung"
+ },
+ {
+  "pertanyaan": "Bagaikan ____ dalam sangkar",
+  "jawaban": "Burung"
+ },
+ {
+  "pertanyaan": "Ada uang ada ____",
+  "jawaban": "Barang"
+ },
+ {
+  "pertanyaan": "Tak kenal maka tak ____",
+  "jawaban": "sayang"
+ },
+ {
+  "pertanyaan": "Bagai ____ dibelah dua",
+  "jawaban": "Pinang"
+ },
+ {
+  "pertanyaan": "Diam ____ bahasa",
+  "jawaban": "Seribu"
+ },
+ {
+  "pertanyaan": "Harimau mati meninggalkan ____ , gajah mati meninggalkan gading",
+  "jawaban": "Belang"
+ },
+ {
+  "pertanyaan": "____ lupa akan kulitnya",
+  "jawaban": "Kacang"
+ },
+ {
+  "pertanyaan": "____ batu sembunyi tangan",
+  "jawaban": "Lempar"
+ },
+ {
+  "pertanyaan": "Air ____ menghanyutkan",
+  "jawaban": "Tenang"
+ },
+ {
+  "pertanyaan": "Datang tak dijemput ____ tidak diantar",
+  "jawaban": "Pulang"
+ },
+ {
+  "pertanyaan": "Dari ____ yang jernih tak akan mengalir air yang keruh",
+  "jawaban": "Telaga"
+ },
+ {
+  "pertanyaan": "____ badan dikandung tanah budi baik terkenang juga",
+  "jawaban": "Hancur"
+ },
+ {
+  "pertanyaan": "____ berbulu ayam",
+  "jawaban": "Musang"
+ },
+ {
+  "pertanyaan": "Berakit-rakit ke ____",
+  "jawaban": "hulu"
+ },
+ {
+  "pertanyaan": "Tua-tua ____ makin tua makin menjadi",
+  "jawaban": "Keladi"
+ },
+ {
+  "pertanyaan": "Berat sama ____ , ringan sama dijinjing",
+  "jawaban": "Dipikul"
+ },
+ {
+  "pertanyaan": "Bagai ____ merindukan bulan",
+  "jawaban": "Pungguk"
+ },
+ {
+  "pertanyaan": "Air susu ____ dengan air tuba",
+  "jawaban": "Dibalas"
+ },
+ {
+  "pertanyaan": "Bagai burung dalam ____",
+  "jawaban": "Sangkar"
+ },
+ {
+  "pertanyaan": "Berguru kepalang ajar seperti bunga ____ tak jadi",
+  "jawaban": "Kembang"
+ },
+ {
+  "pertanyaan": "Anjing menggonggong kafilah ____",
+  "jawaban": "Berlalu"
+ },
+ {
+  "pertanyaan": "Dunia tak ____ daun kelor",
+  "jawaban": "Selebar"
+ },
+ {
+  "pertanyaan": "Gajah di ____ mata tak tampat, semut diseberang lautan tampak",
+  "jawaban": "Pelupuk"
+ },
+ {
+  "pertanyaan": "Gajah mati meninggalkan gading, ____ mati meninggalkan belang",
+  "jawaban": "Harimau"
+ },
+ {
+  "pertanyaan": "Menepuk air di dulang, terpercik muka ____",
+  "jawaban": "Sendiri"
+ },
+ {
+  "pertanyaan": "Seperti pinang ____ dua",
+  "jawaban": "Dibelah"
+ },
+ {
+  "pertanyaan": "Nasi sudah menjadi ____",
+  "jawaban": "bubur"
+ },
+ {
+  "pertanyaan": "Dari semak ke ____",
+  "jawaban": "Belukar"
+ },
+ {
+  "pertanyaan": "Daripada hidup bercermin ____ , lebih baik mati berkalang tanah",
+  "jawaban": "Bangkai"
+ },
+ {
+  "pertanyaan": "Habis ______ sepah dibuang",
+  "jawaban": "Manis"
+ },
+ {
+  "pertanyaan": "Laksana ____ beriring",
+  "jawaban": "semut"
+ },
+ {
+  "pertanyaan": "Maksud hati memeluk ____ , apa daya tangan tak sampai",
+  "jawaban": "Gunung"
+ },
+ {
+  "pertanyaan": "Malu _____ sesat di jalan",
+  "jawaban": "Bertanya"
+ },
+ {
+  "pertanyaan": "Sambil _____ minum air",
+  "jawaban": "Menyelam"
+ },
+ {
+  "pertanyaan": "Ada uang abang di ____ , tak ada uang abang melayang",
+  "jawaban": "Sayang"
+ },
+ {
+  "pertanyaan": "Air susu dibalas dengan air ____",
+  "jawaban": "Tuba"
+ },
+ {
+  "pertanyaan": "Kacang lupa akan _____",
+  "jawaban": "Kulitnya"
+ },
+ {
+  "pertanyaan": "_____ air ludah",
+  "jawaban": "Menjilat"
+ },
+ {
+  "pertanyaan": "_____ berburu/berbulu domba",
+  "jawaban": "Serigala"
+ },
+ {
+  "pertanyaan": "Lidah tak _____",
+  "jawaban": "Bertulang"
+ },
+ {
+  "pertanyaan": "Selama hayat masih di ______ badan",
+  "jawaban": "Kandung"
+ },
+ {
+  "pertanyaan": "Jangan ____ di air keruh",
+  "jawaban": "Bercermin"
+ },
+ {
+  "pertanyaan": "Buah jatuh tidak jauh dari ____",
+  "jawaban": "Pohon"
+ },
+ {
+  "pertanyaan": "Air beriak tanda tak ____",
+  "jawaban": "Dalam"
+ },
+ {
+  "pertanyaan": "Sekali mendayung, dua tiga ____ dilalui",
+  "jawaban": "Pulau"
+ },
+ {
+  "pertanyaan": "Makin murah, makin ____",
+  "jawaban": "Dicari"
+ },
+ {
+  "pertanyaan": "Rajin pangkal ____ , rajin pangkal pandai",
+  "jawaban": "Pandai"
+ },
+ {
+  "pertanyaan": "Sambil menyelam minum ____",
+  "jawaban": "Air"
+ },
+ {
+  "pertanyaan": "Karena nila setitik, rusak susu ____",
+  "jawaban": "Sebelahan"
+ },
+ {
+  "pertanyaan": "Tong kosong ____ bunyinya",
+  "jawaban": "Nyaring"
+ }
 ]
