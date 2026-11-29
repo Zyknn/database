@@ -671,1021 +671,826 @@
  },
  {
   "index": 134,
-  "soal": "Malam hari, Sayap, Hitam, Darah",
-  "jawaban": "KELELAWAR"
- },
- {
-  "index": 135,
   "soal": "Segitiga, Mesir, Firaun",
   "jawaban": "PIRAMIDA"
  },
  {
-  "index": 136,
+  "index": 135,
   "soal": "Butiran, Pasir, Manis",
   "jawaban": "GULA"
  },
  {
-  "index": 137,
+  "index": 136,
   "soal": "Alat Musik, Sunda, Bambu, Bunyi",
   "jawaban": "ANGKLUNG"
  },
  {
-  "index": 138,
+  "index": 137,
   "soal": "Padi, Butiran, Kering, Gabah",
   "jawaban": "BERAS"
  },
  {
-  "index": 139,
+  "index": 138,
   "soal": "Rumah, Suku, Pegunungan, Sulawesi",
   "jawaban": "TORAJA"
  },
  {
-  "index": 140,
+  "index": 139,
   "soal": "Transportasi, Air, Kayu, Dayung",
   "jawaban": "PERAHU"
  },
  {
-  "index": 141,
+  "index": 140,
   "soal": "Pagi Hari, Pegunungan, Pandangan, Dingin",
   "jawaban": "KABUT"
  },
  {
-  "index": 142,
-  "soal": "Alas, Kaki, Tali",
-  "jawaban": "SEPATU"
- },
- {
-  "index": 143,
+  "index": 141,
   "soal": "Rumput, Jenggot, Tanduk, Sate",
   "jawaban": "KAMBING"
  },
  {
-  "index": 144,
-  "soal": "Memasak, Cair, licin, Goreng",
-  "jawaban": "MINYAK"
- },
- {
-  "index": 145,
+  "index": 142,
   "soal": "Bulat, Lempar, Tendang",
   "jawaban": "BOLA"
  },
  {
-  "index": 146,
+  "index": 143,
   "soal": "Roda dua, Kaki, Kayuh, Olahraga",
   "jawaban": "SEPEDA"
  },
  {
-  "index": 147,
+  "index": 144,
   "soal": "Angka, Kecil, Hitung, Alat",
   "jawaban": "KALKULATOR"
  },
  {
-  "index": 148,
+  "index": 145,
   "soal": "Kecil, Kelompok, Sarang, Hewan",
   "jawaban": "SEMUT"
  },
  {
-  "index": 149,
+  "index": 146,
   "soal": "Pantai, Hewan, Invertebrata, Capit",
   "jawaban": "KEPITING"
  },
  {
-  "index": 150,
+  "index": 147,
   "soal": "Menghibur, Sule, Tertawa",
   "jawaban": "PELAWAK"
  },
  {
-  "index": 151,
+  "index": 148,
   "soal": "Mengelap, Kain, Kering, Mandi",
   "jawaban": "HANDUK"
  },
  {
-  "index": 152,
+  "index": 149,
   "soal": "Bulat, Lubang, Tepung",
   "jawaban": "DONAT"
  },
  {
-  "index": 153,
+  "index": 150,
   "soal": "Gerhana, Sinar, Malam",
   "jawaban": "BULAN"
  },
  {
-  "index": 154,
+  "index": 151,
   "soal": "Udara, Kaca, Rumah",
   "jawaban": "JENDELA"
  },
  {
-  "index": 155,
+  "index": 152,
   "soal": "Wadah, Makanan, Pecah",
   "jawaban": "PIRING"
  },
  {
-  "index": 156,
+  "index": 153,
   "soal": "Hewan, Besar, Cula",
   "jawaban": "BADAK"
  },
  {
-  "index": 157,
+  "index": 154,
   "soal": "Bangunan, Tempat, Hunian",
   "jawaban": "RUMAH"
  },
  {
-  "index": 158,
+  "index": 155,
   "soal": "Lubang, Wajah, Hirup, Nafas",
   "jawaban": "HIDUNG"
  },
  {
-  "index": 159,
+  "index": 156,
   "soal": "Pohon, Bagian Bawah",
   "jawaban": "AKAR"
  },
  {
-  "index": 160,
+  "index": 157,
   "soal": "Alat, Makan, Menusuk",
   "jawaban": "GARPU"
  },
  {
-  "index": 161,
+  "index": 158,
   "soal": "Lubang, Air, Timba",
   "jawaban": "SUMUR"
  },
  {
-  "index": 162,
+  "index": 159,
   "soal": "Bagian, Belakang, Hewan",
   "jawaban": "EKOR"
  },
  {
-  "index": 163,
+  "index": 160,
   "soal": "Surya, Bumi, Sumber Terang",
   "jawaban": "MATAHARI"
  },
  {
-  "index": 164,
+  "index": 161,
   "soal": "Kera, Langka, Hutan",
   "jawaban": "ORANGUTAN"
  },
  {
-  "index": 165,
+  "index": 162,
   "soal": "Air, Aliran, Hulu, Hilir",
   "jawaban": "SUNGAI"
  },
  {
-  "index": 166,
+  "index": 163,
   "soal": "Buah, Bulan, Santan",
   "jawaban": "KELAPA"
  },
  {
-  "index": 167,
+  "index": 164,
   "soal": "Kadal, Ubah, Warna",
   "jawaban": "BUNGLON"
  },
  {
-  "index": 168,
+  "index": 165,
   "soal": "Perusahaan, Negara, Minyak",
   "jawaban": "PERTAMINA"
  },
  {
-  "index": 169,
+  "index": 166,
   "soal": "Energi, Radioaktif, Uranium",
   "jawaban": "NUKLIR"
  },
  {
-  "index": 170,
+  "index": 167,
   "soal": "Ilmu, Sifat, Materi",
   "jawaban": "FISIKA"
  },
  {
-  "index": 171,
+  "index": 168,
   "soal": "Galaksi, Tata Surya",
   "jawaban": "BIMASAKTI"
  },
  {
-  "index": 172,
+  "index": 169,
   "soal": "Musik, Indonesia, Goyang, Gendang",
   "jawaban": "DANGDUT"
  },
  {
-  "index": 173,
+  "index": 170,
   "soal": "Burung, Langka, Papua",
   "jawaban": "CENDRAWASIH"
  },
  {
-  "index": 174,
+  "index": 171,
   "soal": "Tulang Besi, Wayang, Terbang, Sakti",
   "jawaban": "GATOT KACA"
  },
  {
-  "index": 175,
+  "index": 172,
   "soal": "Mentimun, Asam, Asin",
   "jawaban": "ACAR"
  },
  {
-  "index": 176,
+  "index": 173,
   "soal": "Ruang, Tunggu, Bis",
   "jawaban": "HALTE"
  },
  {
-  "index": 177,
+  "index": 174,
   "soal": "Tanah, Petani, Padi",
   "jawaban": "SAWAH"
  },
  {
-  "index": 178,
+  "index": 175,
   "soal": "Bintang, Langit, Malam, Cahaya",
   "jawaban": "BINTANG"
  },
  {
-  "index": 179,
+  "index": 176,
   "soal": "Benda, Bermain, Duduk, Rantai",
   "jawaban": "AYUNAN"
  },
  {
-  "index": 180,
+  "index": 177,
   "soal": "Tempat, Barang, Ruangan",
   "jawaban": "GUDANG"
  },
  {
-  "index": 181,
+  "index": 178,
   "soal": "Benda, Tempat, Simpan, Pakaian",
   "jawaban": "LEMARI"
  },
  {
-  "index": 182,
+  "index": 179,
   "soal": "Hitam, Putih, Hujan, Melayang",
   "jawaban": "AWAN"
  },
  {
-  "index": 183,
+  "index": 180,
   "soal": "Asap, Knalpot, Lingkungan",
   "jawaban": "POLUSI"
  },
  {
-  "index": 184,
+  "index": 181,
   "soal": "Beras, Gula, Sayur",
   "jawaban": "SEMBAKO"
  },
  {
-  "index": 185,
-  "soal": "Minyak Sayur, Santan, Tumbuhan",
-  "jawaban": "KELAPA"
- },
- {
-  "index": 186,
+  "index": 182,
   "soal": "Kendaraan, Kayuh, Roda, Tiga",
   "jawaban": "BECAK"
  },
  {
-  "index": 187,
+  "index": 183,
   "soal": "Pelindung Rumah, Besi, Pingir Jalan",
   "jawaban": "PAGAR"
  },
  {
-  "index": 188,
+  "index": 184,
   "soal": "Alat, Debu, Bersih",
   "jawaban": "KEMOCENG"
  },
  {
-  "index": 189,
+  "index": 185,
   "soal": "Benda, Puntung, Sampah",
   "jawaban": "ASBAK"
  },
  {
-  "index": 190,
+  "index": 186,
   "soal": "Tempat, Naik/Turun, Lantai",
   "jawaban": "LIFT"
  },
  {
-  "index": 191,
+  "index": 187,
   "soal": "Benda, Berdiri, Panjang",
   "jawaban": "TIANG"
  },
  {
-  "index": 192,
-  "soal": "Asin, Putih, Masakan",
-  "jawaban": "GARAM"
- },
- {
-  "index": 193,
+  "index": 188,
   "soal": "Meledak, Panas, Indah, Cahaya",
   "jawaban": "KEMBANG API"
  },
  {
-  "index": 194,
+  "index": 189,
   "soal": "Acara, Peresmian, Sepasang",
   "jawaban": "NIKAH"
  },
  {
-  "index": 195,
+  "index": 190,
   "soal": "Putih, Biru, Menjaga",
   "jawaban": "SATPAM"
  },
  {
-  "index": 196,
+  "index": 191,
   "soal": "Barat, Timur, Utara, Selatan",
   "jawaban": "KOMPAS"
  },
  {
-  "index": 197,
+  "index": 192,
   "soal": "Tempat, Kereta, Tiket",
   "jawaban": "STASIUN"
  },
  {
-  "index": 198,
+  "index": 193,
   "soal": "Transportasi, Roda Tiga, Kayu, Kuda",
   "jawaban": "DELMAN"
  },
  {
-  "index": 199,
+  "index": 194,
   "soal": "Roti, Stroberi, Cair",
   "jawaban": "SELAI"
  },
  {
-  "index": 200,
-  "soal": "Pelihara, Lucu, Taring, Lonceng",
-  "jawaban": "KUCING"
- },
- {
-  "index": 201,
+  "index": 195,
   "soal": "Tabung, Air, Kaca",
   "jawaban": "GELAS"
  },
  {
-  "index": 202,
+  "index": 196,
   "soal": "Telinga, Alat, Musik, Bunyi",
   "jawaban": "EARPHONE"
  },
  {
-  "index": 203,
+  "index": 197,
   "soal": "Duduk, Santai, Kayu, Kaki",
   "jawaban": "KURSI"
  },
  {
-  "index": 204,
+  "index": 198,
   "soal": "Sejarah, Wisata, Yogya",
   "jawaban": "BOROBUDUR"
  },
  {
-  "index": 205,
+  "index": 199,
   "soal": "Runcing, Mulut, Makanan, Mengoyak",
   "jawaban": "TARING"
  },
  {
-  "index": 206,
+  "index": 200,
   "soal": "Riak, Gulung, Air, Pantai",
   "jawaban": "OMBAK"
  },
  {
-  "index": 207,
+  "index": 201,
   "soal": "Udara, Bergerak, Sejuk",
   "jawaban": "ANGIN"
  },
  {
-  "index": 208,
+  "index": 202,
   "soal": "Hewan, Langka, Hutan, Kalimantan",
   "jawaban": "ORANG UTAN"
  },
  {
-  "index": 209,
+  "index": 203,
   "soal": "Alat, Musik, Doremi, Kotak",
   "jawaban": "PIANO"
  },
  {
-  "index": 210,
+  "index": 204,
   "soal": "Wadah, Air, Toilet, Besar",
   "jawaban": "EMBER"
  },
  {
-  "index": 211,
+  "index": 205,
   "soal": "Buah, Oranye, Bulat",
   "jawaban": "JERUK"
  },
  {
-  "index": 212,
+  "index": 206,
   "soal": "Rambut, Rapi, Rapat, Alat",
   "jawaban": "SISIR"
  },
  {
-  "index": 213,
+  "index": 207,
   "soal": "Kotak, Tidur, Empuk",
   "jawaban": "KASUR"
  },
  {
-  "index": 214,
+  "index": 208,
   "soal": "Udara, Ban, Naik/Turun",
   "jawaban": "POMPA"
  },
  {
-  "index": 215,
+  "index": 209,
   "soal": "Tipis, Tajam, Benang",
   "jawaban": "JARUM"
  },
  {
-  "index": 216,
+  "index": 210,
   "soal": "Lap, Kaki, Kain",
   "jawaban": "KESET"
  },
  {
-  "index": 217,
+  "index": 211,
   "soal": "Tv, Alat, Jarak Jauh, Siaran",
   "jawaban": "REMOT"
  },
  {
-  "index": 218,
+  "index": 212,
   "soal": "Madu, Hewan, Terbang",
   "jawaban": "LEBAH"
  },
  {
-  "index": 219,
+  "index": 213,
   "soal": "Hewan, Dinding, Melata, Nempel",
   "jawaban": "CICAK"
  },
  {
-  "index": 220,
+  "index": 214,
   "soal": "Alat, Gesek, Bunyi, Musik",
   "jawaban": "BIOLA"
  },
  {
-  "index": 221,
+  "index": 215,
   "soal": "Panjang, Listrik, Pln",
   "jawaban": "KABEL"
  },
  {
-  "index": 222,
-  "soal": "Alat, Makan, Tajam",
-  "jawaban": "GARPU"
- },
- {
-  "index": 223,
-  "soal": "Alat, Potong, Dapur",
-  "jawaban": "PISAU"
- },
- {
-  "index": 224,
+  "index": 216,
   "soal": "Api, Kayu, Kecil",
   "jawaban": "KOREK"
  },
  {
-  "index": 225,
+  "index": 217,
   "soal": "Pekerjaan, Pesawat, Mengendarai",
   "jawaban": "PILOT"
  },
  {
-  "index": 226,
+  "index": 218,
   "soal": "Kirim, Barang, Pekerjaan",
   "jawaban": "KURIR"
  },
  {
-  "index": 227,
+  "index": 219,
   "soal": "Pekerjaan, Hitung, Belanja, Toko",
   "jawaban": "KASIR"
  },
  {
-  "index": 228,
+  "index": 220,
   "soal": "Pengobatan, Pekerjaan, Tradisional",
   "jawaban": "TABIB"
  },
  {
-  "index": 229,
+  "index": 221,
   "soal": "Pekerjaan, Mengendarai, Delman",
   "jawaban": "KUSIR"
  },
  {
-  "index": 230,
+  "index": 222,
   "soal": "Pohon, Lembah, Bukit, Lebat",
   "jawaban": "HUTAN"
  },
  {
-  "index": 231,
+  "index": 223,
   "soal": "Anak, Mainan, Lucu",
   "jawaban": "BONEKA"
  },
  {
-  "index": 232,
+  "index": 224,
   "soal": "Leher, Perhiasan, Emas",
   "jawaban": "KALUNG"
  },
  {
-  "index": 233,
+  "index": 225,
   "soal": "Transportasi, Panjang, Rel",
   "jawaban": "KERETA"
  },
  {
-  "index": 234,
+  "index": 226,
   "soal": "Siaran, Sinyal, Tv, Alat",
   "jawaban": "ANTENA"
  },
  {
-  "index": 235,
+  "index": 227,
   "soal": "Tempat, Kendaraan, Penyimpanan, Luas",
   "jawaban": "PARKIRAN"
  },
  {
-  "index": 236,
+  "index": 228,
   "soal": "Tiup, Bunyi, Alat",
   "jawaban": "TEROMPET"
  },
  {
-  "index": 237,
+  "index": 229,
   "soal": "Buah, Bulat, Air, Biji",
   "jawaban": "SEMANGKA"
  },
  {
-  "index": 238,
+  "index": 230,
   "soal": "Tempat, Guru, Murid, Belajar",
   "jawaban": "SEKOLAH"
  },
  {
-  "index": 239,
+  "index": 231,
   "soal": "Seram, Sepi, Tempat, Meninggal",
   "jawaban": "KUBURAN"
  },
  {
-  "index": 240,
+  "index": 232,
   "soal": "Pesawat, Tiket, Penerbangan",
   "jawaban": "BANDARA"
  },
  {
-  "index": 241,
+  "index": 233,
   "soal": "Loreng, Senjata, Perang",
   "jawaban": "TENTARA"
  },
  {
-  "index": 242,
+  "index": 234,
   "soal": "Tajam, Kayu, Potong",
   "jawaban": "GERGAJI"
  },
  {
-  "index": 243,
+  "index": 235,
   "soal": "Alat, Meledak, Lempar, Tentara",
   "jawaban": "GERANAT"
  },
  {
-  "index": 244,
+  "index": 236,
   "soal": "Kotak, Komputer, Layar, Resolusi",
   "jawaban": "MONITOR"
  },
  {
-  "index": 245,
-  "soal": "Kotak, Kaca, Rumah, Depan",
-  "jawaban": "JENDELA"
- },
- {
-  "index": 246,
+  "index": 237,
   "soal": "Sawah, Petani, Tanah, Alat",
   "jawaban": "CANGKUL"
  },
  {
-  "index": 247,
+  "index": 238,
   "soal": "Dorong, Pedagang, Alat, Roda",
   "jawaban": "GEROBAK"
  },
  {
-  "index": 248,
+  "index": 239,
   "soal": "Hewan, Leher, Tinggi, Coklat",
   "jawaban": "JERAPAH"
  },
  {
-  "index": 249,
+  "index": 240,
   "soal": "Bunyi, Kucing, Benda, Leher",
   "jawaban": "LONCENG"
  },
  {
-  "index": 250,
+  "index": 241,
   "soal": "Tajam, Kertas, Potong, Alat",
   "jawaban": "GUNTING"
  },
  {
-  "index": 251,
+  "index": 242,
   "soal": "Hewan, Wortel, Loncat",
   "jawaban": "KELINCI"
  },
  {
-  "index": 252,
+  "index": 243,
   "soal": "Bekerja, Tempat, Karyawan",
   "jawaban": "KANTOR"
  },
  {
-  "index": 253,
+  "index": 244,
   "soal": "Tempat, Obat, Jual, Racikan",
   "jawaban": "APOTEK"
  },
  {
-  "index": 254,
+  "index": 245,
   "soal": "Rumah Sakit, Merawat, Pekerjaan",
   "jawaban": "SUSTER"
  },
  {
-  "index": 255,
+  "index": 246,
   "soal": "Mengayomi, Wanita, Keamanan",
   "jawaban": "POLWAN"
  },
  {
-  "index": 256,
+  "index": 247,
   "soal": "Suntik, Obat, Periksa, Pekerjaan",
   "jawaban": "DOKTER"
  },
  {
-  "index": 257,
+  "index": 248,
   "soal": "Tajam, Kesaktria, Senjata",
   "jawaban": "PEDANG"
  },
  {
-  "index": 258,
+  "index": 249,
   "soal": "Cahaya, Malam, Alat, Batterai",
   "jawaban": "SENTER"
  },
  {
-  "index": 259,
-  "soal": "Alas, Makanan, Bulat, Kaca",
-  "jawaban": "PIRING"
- },
- {
-  "index": 260,
+  "index": 250,
   "soal": "Serut, Kayu, Menulis, Alat",
   "jawaban": "PENSIL"
  },
  {
-  "index": 261,
+  "index": 251,
   "soal": "Alas, Kaki, Karet",
   "jawaban": "SANDAL"
  },
  {
-  "index": 262,
+  "index": 252,
   "soal": "Kepiting, Hama Sawah, Air Tawar",
   "jawaban": "YUYU"
  },
  {
-  "index": 263,
+  "index": 253,
   "soal": "Burung, Hitam, Peniru",
   "jawaban": "BEO"
  },
  {
-  "index": 264,
+  "index": 254,
   "soal": "Rekening, Keuangan, Pekerjaan",
   "jawaban": "AKUNTAN"
  },
  {
-  "index": 265,
+  "index": 255,
   "soal": "Bergelambir, Tungkai, Panjang, Besar",
   "jawaban": "KALKUN"
  },
  {
-  "index": 266,
+  "index": 256,
   "soal": "Teknologi, Merancang, Pekerjaan",
   "jawaban": "INSINYUR"
  },
  {
-  "index": 267,
-  "soal": "Capit, Merah, Kaki 10",
-  "jawaban": "KEPITING"
- },
- {
-  "index": 268,
+  "index": 257,
   "soal": "Kapal, Kapten, Perwira",
   "jawaban": "NAHKODA"
  },
  {
-  "index": 269,
+  "index": 258,
   "soal": "Punggung Melengkung, Dikonsumsi, Hewan Laut",
   "jawaban": "UDANG"
  },
  {
-  "index": 270,
+  "index": 259,
   "soal": "Penyunting, Berita, Naskah",
   "jawaban": "EDITOR"
  },
  {
-  "index": 271,
+  "index": 260,
   "soal": "Daging Merah, Perenang, Handal, Ikan",
   "jawaban": "TUNA"
  },
  {
-  "index": 272,
+  "index": 261,
   "soal": "Berilmu, Pengajar, Sekolah",
   "jawaban": "GURU"
  },
  {
-  "index": 273,
+  "index": 262,
   "soal": "Pekerjaan, Peraga, Produk",
   "jawaban": "MODEL"
  },
  {
-  "index": 274,
+  "index": 263,
   "soal": "Bantuan, Hukum, Terdakwa",
   "jawaban": "PENGACARA"
  },
  {
-  "index": 275,
+  "index": 264,
   "soal": "Leher Panjang, Itik, Putih",
   "jawaban": "ANGSA"
  },
  {
-  "index": 276,
+  "index": 265,
   "soal": "Moluska, Lambat, Bekicot",
   "jawaban": "SIPUT"
  },
  {
-  "index": 277,
+  "index": 266,
   "soal": "Kabupaten, Pns, Pemimpin",
   "jawaban": "BUPATI"
  },
  {
-  "index": 278,
+  "index": 267,
   "soal": "Lipan, Nokturnal, Beracun",
   "jawaban": "KELABANG"
  },
  {
-  "index": 279,
+  "index": 268,
   "soal": "Hitam, Laut, Berduri",
   "jawaban": "LANDAK LAUT"
  },
  {
-  "index": 280,
+  "index": 269,
   "soal": "Butir, Air, Langit",
   "jawaban": "HUJAN"
  },
  {
-  "index": 281,
+  "index": 270,
   "soal": "Keyboard, Monitor, Wifi",
   "jawaban": "LAPTOP"
  },
  {
-  "index": 282,
-  "soal": "Orang, Penyakit, Sembuh",
-  "jawaban": "DOKTER"
- },
- {
-  "index": 283,
-  "soal": "Buah, Hijau, Merah",
-  "jawaban": "SEMANGKA"
- },
- {
-  "index": 284,
+  "index": 271,
   "soal": "Olahraga, Bulu, Tangkis",
   "jawaban": "BADMINTON"
  },
  {
-  "index": 285,
-  "soal": "Segitiga, Batu, Firaun",
-  "jawaban": "PIRAMIDA"
- },
- {
-  "index": 286,
-  "soal": "Candi, Megah, Buddha",
-  "jawaban": "BOROBUDUR"
- },
- {
-  "index": 287,
+  "index": 272,
   "soal": "Sansekerta, Ideologi Negara",
   "jawaban": "PANCASILA"
  },
  {
-  "index": 288,
+  "index": 273,
   "soal": "Gunung, Jawa, Tertinggi",
   "jawaban": "SEMERU"
  },
  {
-  "index": 289,
+  "index": 274,
   "soal": "Samudera, Terluas, Dunia",
   "jawaban": "PASIFIK"
  },
  {
-  "index": 290,
+  "index": 275,
   "soal": "Burung, Lambang, Negara",
   "jawaban": "GARUDA"
  },
  {
-  "index": 291,
-  "soal": "Benda, Atap, Rumah",
-  "jawaban": "GENTENG"
- },
- {
-  "index": 292,
+  "index": 276,
   "soal": "Gunung, Tertinggi, Dunia",
   "jawaban": "EVEREST"
  },
  {
-  "index": 293,
+  "index": 277,
   "soal": "Kera, Hidung, Besar",
   "jawaban": "BEKANTAN"
  },
  {
-  "index": 294,
-  "soal": "Pelabuhan, Pesawat, Terbang",
-  "jawaban": "BANDARA"
- },
- {
-  "index": 295,
-  "soal": "Hewan, Leher, Panjang",
-  "jawaban": "JERAPAH"
- },
- {
-  "index": 296,
+  "index": 278,
   "soal": "Kolam, Besar, Buatan",
   "jawaban": "WADUK"
  },
  {
-  "index": 297,
+  "index": 279,
   "soal": "Buah, Kulit, Duri",
   "jawaban": "DURIAN"
  },
  {
+  "index": 280,
+  "soal": "Video, Pendek, Aplikasi, Viral, Musik",
+  "jawaban": "TIKTOK"
+ },
+ {
+  "index": 281,
+  "soal": "Dompet, Digital, Pindai, Bayar, Aplikasi",
+  "jawaban": "QRIS"
+ },
+ {
+  "index": 282,
+  "soal": "Chatbot, AI, Tugas, Membantu, Menjawab",
+  "jawaban": "CHATGPT"
+ },
+ {
+  "index": 283,
+  "soal": "Baterai, Kabel, Ponsel, Mengisi, Colok",
+  "jawaban": "CHARGER"
+ },
+ {
+  "index": 284,
+  "soal": "Motor, Listrik, Baterai, Hemat, Lingkungan",
+  "jawaban": "MOTOR LISTRIK"
+ },
+ {
+  "index": 285,
+  "soal": "Kereta, Cepat, Jakarta, Bandung, Stasiun",
+  "jawaban": "KERETA CEPAT"
+ },
+ {
+  "index": 286,
+  "soal": "Peta, Digital, Navigasi, Rute, Jalan",
+  "jawaban": "GOOGLE MAPS"
+ },
+ {
+  "index": 287,
+  "soal": "Internet, Nirkabel, Tanpa, Kabel, Sinyal",
+  "jawaban": "WIFI"
+ },
+ {
+  "index": 288,
+  "soal": "Konten, Kreator, Video, Media, Sosial",
+  "jawaban": "KREATOR KONTEN"
+ },
+ {
+  "index": 289,
+  "soal": "Dompet, Digital, Aplikasi, Saldo, Transfer",
+  "jawaban": "E WALLET"
+ },
+ {
+  "index": 290,
+  "soal": "Kerja, Remote, Laptop, Online, Rumah",
+  "jawaban": "WORK FROM HOME"
+ },
+ {
+  "index": 291,
+  "soal": "Kurir, Paket, Antar, Aplikasi, Alamat",
+  "jawaban": "EKSPEDISI"
+ },
+ {
+  "index": 292,
+  "soal": "Game, Ponsel, Online, Tim, Menang",
+  "jawaban": "GAME ONLINE"
+ },
+ {
+  "index": 293,
+  "soal": "Makan, Sehat, Bergizi, Sekolah, Program",
+  "jawaban": "MAKAN BERGIZI"
+ },
+ {
+  "index": 294,
+  "soal": "Kamera, Selfie, Depan, Konten, Wajah",
+  "jawaban": "SELFIE"
+ },
+ {
+  "index": 295,
+  "soal": "Aplikasi, Foto, Filter, Story, Unggah",
+  "jawaban": "INSTAGRAM"
+ },
+ {
+  "index": 296,
+  "soal": "Pengiriman, Uang, Bank, Aplikasi, Transfer",
+  "jawaban": "M BANGKING"
+ },
+ {
+  "index": 297,
+  "soal": "Tiket, Kereta, Pesawat, Aplikasi, Perjalanan",
+  "jawaban": "TIKET ONLINE"
+ },
+ {
   "index": 298,
-  "soal": "Video, Pendek, Aplikasi, Viral, Musik",
-  "jawaban": "TIKTOK"
- },
- {
-  "index": 299,
-  "soal": "Dompet, Digital, Pindai, Bayar, Aplikasi",
-  "jawaban": "QRIS"
- },
- {
-  "index": 300,
-  "soal": "Chatbot, AI, Tugas, Membantu, Menjawab",
-  "jawaban": "CHATGPT"
- },
- {
-  "index": 301,
-  "soal": "Baterai, Kabel, Ponsel, Mengisi, Colok",
-  "jawaban": "CHARGER"
- },
- {
-  "index": 302,
-  "soal": "Motor, Listrik, Baterai, Hemat, Lingkungan",
-  "jawaban": "MOTOR LISTRIK"
- },
- {
-  "index": 303,
-  "soal": "Kamera, Konten, Video, Kreator, Promosi",
-  "jawaban": "KAMERA"
- },
- {
-  "index": 304,
-  "soal": "Kereta, Cepat, Jakarta, Bandung, Stasiun",
-  "jawaban": "KERETA CEPAT"
- },
- {
-  "index": 305,
-  "soal": "Peta, Digital, Navigasi, Rute, Jalan",
-  "jawaban": "GOOGLE MAPS"
- },
- {
-  "index": 306,
-  "soal": "Internet, Nirkabel, Tanpa, Kabel, Sinyal",
-  "jawaban": "WIFI"
- },
- {
-  "index": 307,
-  "soal": "Konten, Kreator, Video, Media, Sosial",
-  "jawaban": "KREATOR KONTEN"
- },
- {
-  "index": 308,
-  "soal": "Dompet, Digital, Aplikasi, Saldo, Transfer",
-  "jawaban": "E WALLET"
- },
- {
-  "index": 309,
-  "soal": "Kerja, Remote, Laptop, Online, Rumah",
-  "jawaban": "WORK FROM HOME"
- },
- {
-  "index": 310,
-  "soal": "Kurir, Paket, Antar, Aplikasi, Alamat",
-  "jawaban": "EKSPEDISI"
- },
- {
-  "index": 311,
-  "soal": "Game, Ponsel, Online, Tim, Menang",
-  "jawaban": "GAME ONLINE"
- },
- {
-  "index": 312,
-  "soal": "Makan, Sehat, Bergizi, Sekolah, Program",
-  "jawaban": "MAKAN BERGIZI"
- },
- {
-  "index": 313,
-  "soal": "Kamera, Selfie, Depan, Konten, Wajah",
-  "jawaban": "SELFIE"
- },
- {
-  "index": 314,
-  "soal": "Aplikasi, Foto, Filter, Story, Unggah",
-  "jawaban": "INSTAGRAM"
- },
- {
-  "index": 315,
-  "soal": "Pengiriman, Uang, Bank, Aplikasi, Transfer",
-  "jawaban": "M BANGKING"
- },
- {
-  "index": 316,
-  "soal": "Tiket, Kereta, Pesawat, Aplikasi, Perjalanan",
-  "jawaban": "TIKET ONLINE"
- },
- {
-  "index": 317,
-  "soal": "Kasur, Lipat, Sofa, Ruang, Tamu",
-  "jawaban": "SOFA BED"
- },
- {
-  "index": 318,
-  "soal": "Video, Pendek, Aplikasi, Viral, Musik",
-  "jawaban": "TIKTOK"
- },
- {
-  "index": 319,
-  "soal": "Dompet, Digital, Pindai, Bayar, Aplikasi",
-  "jawaban": "QRIS"
- },
- {
-  "index": 320,
-  "soal": "Chatbot, AI, Tugas, Membantu, Menjawab",
-  "jawaban": "CHATGPT"
- },
- {
-  "index": 321,
-  "soal": "Baterai, Kabel, Ponsel, Mengisi, Colok",
-  "jawaban": "CHARGER"
- },
- {
-  "index": 322,
-  "soal": "Motor, Listrik, Baterai, Hemat, Lingkungan",
-  "jawaban": "MOTOR LISTRIK"
- },
- {
-  "index": 323,
-  "soal": "Kamera, Konten, Video, Kreator, Promosi",
-  "jawaban": "KAMERA"
- },
- {
-  "index": 324,
-  "soal": "Kereta, Cepat, Jakarta, Bandung, Stasiun",
-  "jawaban": "KERETA CEPAT"
- },
- {
-  "index": 325,
-  "soal": "Peta, Digital, Navigasi, Rute, Jalan",
-  "jawaban": "GOOGLE MAPS"
- },
- {
-  "index": 326,
-  "soal": "Internet, Nirkabel, Tanpa, Kabel, Sinyal",
-  "jawaban": "WIFI"
- },
- {
-  "index": 327,
-  "soal": "Konten, Kreator, Video, Media, Sosial",
-  "jawaban": "KREATOR KONTEN"
- },
- {
-  "index": 328,
-  "soal": "Dompet, Digital, Aplikasi, Saldo, Transfer",
-  "jawaban": "E WALLET"
- },
- {
-  "index": 329,
-  "soal": "Kerja, Remote, Laptop, Online, Rumah",
-  "jawaban": "WORK FROM HOME"
- },
- {
-  "index": 330,
-  "soal": "Kurir, Paket, Antar, Aplikasi, Alamat",
-  "jawaban": "EKSPEDISI"
- },
- {
-  "index": 331,
-  "soal": "Game, Ponsel, Online, Tim, Menang",
-  "jawaban": "GAME ONLINE"
- },
- {
-  "index": 332,
-  "soal": "Makan, Sehat, Bergizi, Sekolah, Program",
-  "jawaban": "MAKAN BERGIZI"
- },
- {
-  "index": 333,
-  "soal": "Kamera, Selfie, Depan, Konten, Wajah",
-  "jawaban": "SELFIE"
- },
- {
-  "index": 334,
-  "soal": "Aplikasi, Foto, Filter, Story, Unggah",
-  "jawaban": "INSTAGRAM"
- },
- {
-  "index": 335,
-  "soal": "Pengiriman, Uang, Bank, Aplikasi, Transfer",
-  "jawaban": "M BANGKING"
- },
- {
-  "index": 336,
-  "soal": "Tiket, Kereta, Pesawat, Aplikasi, Perjalanan",
-  "jawaban": "TIKET ONLINE"
- },
- {
-  "index": 337,
   "soal": "Kasur, Lipat, Sofa, Ruang, Tamu",
   "jawaban": "SOFA BED"
  }
